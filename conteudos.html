@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conteúdos - ADS Instituto Federal</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light d-flex flex-column min-vh-100">
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">IFSP - ADS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Início</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">Sobre a Disciplina</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active fw-semibold" aria-current="page" href="conteudos.html">Conteúdos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="bg-primary bg-gradient text-white text-center py-5 shadow-sm">
+        <div class="container py-3">
+            <h1 class="display-5 fw-bold">Conteúdos Estudados</h1>
+            <p class="lead fs-4 opacity-75 mb-0">Trilha de aprendizagem em Desenvolvimento Web 1</p>
+        </div>
+    </header>
+
+    <main class="container my-5 flex-grow-1">
+        
+        <div class="row justify-content-center mb-5">
+            <div class="col-lg-10">
+                <p class="text-secondary fs-5 text-center mb-4">
+                    Ao longo do semestre, a disciplina foi dividida em módulos progressivos, abordando desde os fundamentos de estruturação de hipertexto até lógicas de programação e frameworks modernos de estilização.
+                </p>
+
+                <div class="accordion shadow-sm rounded" id="accordionConteudos">
+                    
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header" id="headingOne">
+                            <button class="accordion-button fw-bold fs-5 text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                                1. Estruturação Básica (HTML5)
+                            </button>
+                        </h2>
+                        <div id="collapseOne" class="accordion-collapse collapse show" aria-labelledby="headingOne" data-bs-parent="#accordionConteudos">
+                            <div class="accordion-body text-secondary">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2">🔹 <strong>Introdução ao HTML:</strong> Uso de tags de texto, listas (ordenadas e não ordenadas), negrito, itálico e links de navegação.</li>
+                                    <li class="mb-2">🔹 <strong>Tabelas:</strong> Criação de tabelas, estruturação de linhas e colunas, atributos.</li>
+                                    <li>🔹 <strong>Formulários:</strong> Estrutura básica, campos de entrada (inputs) e botões.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header" id="headingTwo">
+                            <button class="accordion-button collapsed fw-bold fs-5 text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                                2. Estilização e Design (CSS3)
+                            </button>
+                        </h2>
+                        <div id="collapseTwo" class="accordion-collapse collapse" aria-labelledby="headingTwo" data-bs-parent="#accordionConteudos">
+                            <div class="accordion-body text-secondary">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2">🔹 <strong>Layout com CSS:</strong> Criação e tipos de estilos (inline, interno e externo).</li>
+                                    <li class="mb-2">🔹 <strong>Grid Layout:</strong> Posicionamento avançado de elementos em duas dimensões.</li>
+                                    <li>🔹 <strong>Animações e Transições:</strong> Efeitos visuais dinâmicos sem a necessidade de scripts.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0 border-bottom">
+                        <h2 class="accordion-header" id="headingThree">
+                            <button class="accordion-button collapsed fw-bold fs-5 text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                3. Lógica de Programação (JavaScript)
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" aria-labelledby="headingThree" data-bs-parent="#accordionConteudos">
+                            <div class="accordion-body text-secondary">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2">🔹 <strong>Fundamentos:</strong> Variáveis, tipos de dados, operadores, estruturas condicionais e laços de repetição (Loops).</li>
+                                    <li class="mb-2">🔹 <strong>Funções e Estruturas:</strong> Funções, Arrays e manipulação de Objetos.</li>
+                                    <li>🔹 <strong>DOM e Eventos:</strong> Manipulação do Document Object Model (DOM) e eventos de interatividade na página.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="accordion-item border-0">
+                        <h2 class="accordion-header" id="headingFour">
+                            <button class="accordion-button collapsed fw-bold fs-5 text-primary" type="button" data-bs-toggle="collapse" data-bs-target="#collapseFour" aria-expanded="false" aria-controls="collapseFour">
+                                4. Framework Front-end (Bootstrap)
+                            </button>
+                        </h2>
+                        <div id="collapseFour" class="accordion-collapse collapse" aria-labelledby="headingFour" data-bs-parent="#accordionConteudos">
+                            <div class="accordion-body text-secondary">
+                                <ul class="list-unstyled mb-0">
+                                    <li class="mb-2">🔹 <strong>Introdução:</strong> Sistema de Grid responsivo, tipografia e cores.</li>
+                                    <li class="mb-2">🔹 <strong>Navegação:</strong> Menus interativos (Navbar) e Breadcrumbs.</li>
+                                    <li>🔹 <strong>Componentes Avançados:</strong> Modals, Tooltips, Popovers, Tabelas estilizadas e Layout Responsivo.</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+        <div class="row justify-content-center text-center mt-5">
+            <div class="col-md-8">
+                <hr class="mb-5">
+                <h3 class="fw-bold mb-4">Interatividade na Prática</h3>
+                <p class="text-muted mb-4">Clique no botão abaixo para acionar a funcionalidade JavaScript integrada, que interage diretamente com o DOM (Módulo 3).</p>
+                
+                <button id="btnCuriosidade" class="btn btn-info btn-lg text-white shadow-sm px-5 py-3 rounded-pill fw-bold">
+                    Mostrar Curiosidade Prática
+                </button>
+                
+                <div id="curiosidadeArea" class="mt-4 p-4 alert alert-success border-success shadow-sm rounded-4 text-start" style="display: none;">
+                    <h5 class="alert-heading fw-bold"><i class="bi bi-lightbulb-fill"></i> Você sabia?</h5>
+                    <p class="mb-0">
+                        Dominar a manipulação do DOM com <strong>JavaScript</strong> permite que você altere conteúdos, adicione classes CSS (como as do Bootstrap) ou oculte elementos em tempo real sem precisar recarregar o navegador. Esta própria caixa apareceu devido a uma função que escutou o evento de "click" do botão acima e alterou seu estilo CSS de <code>display: none</code> para <code>display: block</code>!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-dark text-white-50 text-center py-4 mt-auto border-top border-secondary">
+        <div class="container">
+            <small>&copy; 2026 - Projeto Final de Desenvolvimento Web 1 - Instituto Federal</small>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
